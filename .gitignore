@@ -1,0 +1,16 @@
+# Reference repositories (not part of this project)
+cyliang368.github.io-master/
+
+# Downloaded zip files
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
