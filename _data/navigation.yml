@@ -1,0 +1,17 @@
+# Main menu navigation links
+
+main:
+  - title: "About"
+    url: /
+
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Research Projects"
+    url: /portfolio/
+
+  - title: "Datasets"
+    url: /datasets/
+
+  - title: "CV"
+    url: /cv/
